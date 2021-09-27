@@ -1,0 +1,1 @@
+Download all files and place the to the same Matlab path. Run IRlab.app
