@@ -1,0 +1,1 @@
+Pakarinen, T. IRlab - Platform for Dynamic Peripheral Perfusion Thermal Image and Video Analysis, v. i.jk. GitHub repository. Retrieved from https://github.com/TPakar/IRlab [dd.mm.yy]
