@@ -1,1 +1,2 @@
-Tomppa Pakarinen
+Tomppa Pakarinen, (M.Sc) Researcher at Faculty of Medicine and Health Technology, Tampere University, Tampere, Finland tomppa.pakarinen@tuni.fi
+Specializing Medical Physicist Tampere University Hospital (Tays) tomppa.pakarinen@pshp.fi
