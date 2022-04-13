@@ -1,1 +1,1 @@
-Pakarinen, T. IRlab - Platform for Dynamic Thermal Video Analysis for the Assessment of Peripheral Thermal Behavior and Blood Perfusion Evaluation, v. i.jk. GitHub repository. Retrieved from https://github.com/TPakar/IRlab [dd.mm.yy]
+Tomppa Pakarinen, Niku Oksala, Antti Vehkaoja, IRlab - Platform for thermal video analysis in evaluation of peripheral thermal behavior and blood perfusion, Informatics in Medicine Unlocked, 2022, 100940, ISSN 2352-9148, https://doi.org/10.1016/j.imu.2022.100940.
